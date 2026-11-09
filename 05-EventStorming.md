@@ -1,8 +1,8 @@
-# EventStorming (Œ®¤¥«¨à®¢ ­¨¥ á®¡ëâ¨©)
+# EventStorming
 
-‚ ¤ ­­®¬ à §¤¥«¥ ¯à¥¤áâ ¢«¥­  á¯¥æ¨ä¨ª æ¨ï á¨áâ¥¬ë RideNow á ¨á¯®«ì§®¢ ­¨¥¬ ¬¥â®¤  EventStorming. Œ®¤¥«ì ¯®ª §ë¢ ¥â ¯®â®ª á®¡ëâ¨© ®â áª ­¨à®¢ ­¨ï á ¬®ª â  ¤® § ¢¥àè¥­¨ï ¯®¥§¤ª¨ ¨ ®¯« âë.
+Ğ’ Ğ´Ğ°Ğ½Ğ½Ğ¾Ğ¼ Ñ€Ğ°Ğ·Ğ´ĞµĞ»Ğµ Ğ¿Ñ€ĞµĞ´ÑÑ‚Ğ°Ğ²Ğ»ĞµĞ½Ğ° ÑĞ¿ĞµÑ†Ğ¸Ñ„Ğ¸ĞºĞ°Ñ†Ğ¸Ñ ÑĞ¸ÑÑ‚ĞµĞ¼Ñ‹ RideNow Ñ Ğ¸ÑĞ¿Ğ¾Ğ»ÑŒĞ·Ğ¾Ğ²Ğ°Ğ½Ğ¸ĞµĞ¼ Ğ¼ĞµÑ‚Ğ¾Ğ´Ğ° EventStorming.
 
-## ‘å¥¬  EventStorming (Big Picture & Process Modeling)
+## Ğ¡Ñ…ĞµĞ¼Ğ° EventStorming (Big Picture & Process Modeling)
 
 ```plantuml
 @startuml
@@ -18,17 +18,16 @@ skinparam defaultFontName Arial
 
 title RideNow: Event Storming
 
-' Timeline
-(U) **€à¥­¤ â®à** as User
-(C) ‘ª ­¨à®¢ âì_QR as C1
-(E) ‘ ¬®ª â_à §¡«®ª¨à®¢ ­ as E1
+(U) **User** as User
+(C) Scan_QR as C1
+(E) Scooter_Unlocked as E1
 (A) Ride as A1
-(P) à®¢¥àª _¡ « ­á  as P1
-(E) ®¥§¤ª _­ ç â  as E2
-(E) ®¥§¤ª _§ ¢¥àè¥­  as E3
-(C) ‡ ¢¥àè¨âì_¯®¥§¤ªã as C2
-(S) « â¥¦­ë©_è«î§ as PG
-(E) ¯« â _¯à®è«  as E4
+(P) Check_Balance as P1
+(E) Ride_Started as E2
+(E) Ride_Finished as E3
+(C) Finish_Ride as C2
+(S) Payment_Gateway as PG
+(E) Payment_Success as E4
 
 User --> C1
 C1 --> E1
@@ -40,4 +39,3 @@ C2 --> E3
 E3 --> PG
 PG --> E4
 @enduml
-```

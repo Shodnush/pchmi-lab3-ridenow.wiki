@@ -1,32 +1,32 @@
+```markdown
 # Event Modeling
 
-‚ ¤ ­­®¬ à §¤¥«¥ ®¯¨á ­   àå¨â¥ªâãà  á¨áâ¥¬ë RideNow á ¨á¯®«ì§®¢ ­¨¥¬ ¬¥â®¤  Event Modeling.
+Ğ’ Ğ´Ğ°Ğ½Ğ½Ğ¾Ğ¼ Ñ€Ğ°Ğ·Ğ´ĞµĞ»Ğµ Ğ¾Ğ¿Ğ¸ÑĞ°Ğ½Ğ° Ğ°Ñ€Ñ…Ğ¸Ñ‚ĞµĞºÑ‚ÑƒÑ€Ğ° ÑĞ¸ÑÑ‚ĞµĞ¼Ñ‹ RideNow Ñ Ğ¸ÑĞ¿Ğ¾Ğ»ÑŒĞ·Ğ¾Ğ²Ğ°Ğ½Ğ¸ĞµĞ¼ Ğ¼ĞµÑ‚Ğ¾Ğ´Ğ° Event Modeling.
+
+## Ğ¡Ñ…ĞµĞ¼Ğ° ÑÑ€ĞµĞ·Ğ° (Slicing)
 
 ```plantuml
 @startuml
 skinparam shadowing false
-skinparam defaultFontName Arial
-
-rectangle "’à¨££¥à: ‘ª ­¨à®¢ ­¨¥ QR" as T1 #White
-rectangle "Š®¬ ­¤ : StartRide" as C1 #LightBlue
-rectangle "‘®¡ëâ¨¥: RideStarted" as E1 #Orange
+rectangle "Trigger: Scan QR" as T1 #White
+rectangle "Command: StartRide" as C1 #LightBlue
+rectangle "Event: RideStarted" as E1 #Orange
 T1 --> C1
 C1 --> E1
 
-rectangle "à¥¤áâ ¢«¥­¨¥: ªà ­ ¯®¥§¤ª¨" as V1 #LightGreen
+rectangle "View: Active Ride" as V1 #LightGreen
 E1 --> V1
 
-rectangle "’à¨££¥à: Š­®¯ª  ‡ ¢¥àè¨âì" as T2 #White
-rectangle "Š®¬ ­¤ : FinishRide" as C2 #LightBlue
-rectangle "‘®¡ëâ¨¥: RideFinished" as E2 #Orange
+rectangle "Trigger: Finish" as T2 #White
+rectangle "Command: FinishRide" as C2 #LightBlue
+rectangle "Event: RideFinished" as E2 #Orange
 T2 --> C2
 C2 --> E2
 
-rectangle "à¥¤áâ ¢«¥­¨¥: à®¢¥àª  §®­ë" as V2 #LightGreen
-rectangle "Š®¬ ­¤ : ProcessPayment" as C3 #LightBlue
-rectangle "‘®¡ëâ¨¥: PaymentProcessed" as E3 #Orange
+rectangle "View: Check Zone" as V2 #LightGreen
+rectangle "Command: ProcessPayment" as C3 #LightBlue
+rectangle "Event: PaymentProcessed" as E3 #Orange
 E2 --> V2
 V2 --> C3
 C3 --> E3
 @enduml
-```
